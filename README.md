@@ -1,12 +1,15 @@
 # BetoviClean
 
-**Em breve — download em preparação**
+PC limpinho, rápido e sem complicar — feito pra pessoas leigas, fácil de usar.
 
-PC limpinho, sem complicar.
+O BetoviClean limpa o que só ocupa espaço, dá um boost pra deixar o PC mais leve e otimiza o que dá pra melhorar, tudo com poucos cliques e sem medo: suas senhas e favoritos ficam protegidos.
 
-O BetoviClean vai limpar temporários, cache e Lixeira com uma prévia clara do que será apagado, pra liberar espaço sem medo e sem mexer no que importa.
+**[Baixar grátis para Windows](https://github.com/betovistore/BetoviClean/releases/download/v1.1.2/BetoviClean-Setup.exe)**
 
-> 🔒 **Baixar grátis — em breve**
+## Como usar (bem fácil)
+1. Baixe o instalador no botão acima.
+2. Abra o arquivo baixado e clique em Avançar até instalar.
+3. Abra o BetoviClean e clique pra limpar, dar boost e otimizar. Pronto.
 
 Leve, simples e grátis, como todos os programas do Betovi.
 
